@@ -44,10 +44,10 @@ export function flakyFunction(flag: boolean) {
 }
 
 export function typeErrorExample(value: number): string {
-  return value;
+  return String(value);
 }
 
-export function legacyParser(input: any) {
+export function legacyParser(input: unknown) {
   if (typeof input === 'string') {
     return input.trim();
   }
